@@ -1,0 +1,23 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Site.master.cs" Inherits="HostelManagement.SiteMaster" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Hostel Management System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="Content/site.css" rel="stylesheet" />
+    <script src="Scripts/site.js"></script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="topbar">
+            <div class="brand">Hostel Management System</div>
+            <div class="topbar-right">
+                <asp:Label ID="lblUser" runat="server" CssClass="user-pill" />
+                <asp:LinkButton ID="btnLogout" runat="server" CssClass="logout" OnClick="btnLogout_Click" CausesValidation="false">Logout</asp:LinkButton>
+            </div>
+        </div>
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+    </form>
+</body>
+</html>
